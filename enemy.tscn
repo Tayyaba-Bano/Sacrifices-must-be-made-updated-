@@ -1,0 +1,85 @@
+[gd_scene load_steps=18 format=3 uid="uid://d1egy245hoijf"]
+
+[ext_resource type="Script" uid="uid://cmk2f6mfwbc0d" path="res://enemy.gd" id="1_5hcft"]
+[ext_resource type="Texture2D" uid="uid://bthjuoweekuyo" path="res://Assets/SlimeOrange/SlimeOrange_00000.png" id="1_doop2"]
+[ext_resource type="Texture2D" uid="uid://dm0un0qqm4bdu" path="res://Assets/SlimeOrange/SlimeOrange_00001.png" id="2_5hcft"]
+[ext_resource type="Texture2D" uid="uid://jd1ypikmuxbg" path="res://Assets/SlimeOrange/SlimeOrange_00002.png" id="3_nnovl"]
+[ext_resource type="Texture2D" uid="uid://dm0avwkfi8sxf" path="res://Assets/SlimeOrange/SlimeOrange_00003.png" id="4_jmwgi"]
+[ext_resource type="Texture2D" uid="uid://doqn7phc5hnfe" path="res://Assets/SlimeOrange/SlimeOrange_00004.png" id="5_g2u8i"]
+[ext_resource type="Texture2D" uid="uid://dqff3v4snxuw8" path="res://Assets/SlimeOrange/SlimeOrange_00005.png" id="6_otto8"]
+[ext_resource type="Texture2D" uid="uid://cbb15ipnequma" path="res://Assets/SlimeOrange/SlimeOrange_00006.png" id="7_8q82m"]
+[ext_resource type="Texture2D" uid="uid://d4gi04sf13uji" path="res://Assets/SlimeOrange/SlimeOrange_00007.png" id="8_epc7x"]
+[ext_resource type="Texture2D" uid="uid://dxw46w6tfv5my" path="res://Assets/SlimeOrange/SlimeOrange_00008.png" id="9_o7rgc"]
+[ext_resource type="Texture2D" uid="uid://43pfa1sbpkil" path="res://Assets/SlimeOrange/SlimeOrange_00009.png" id="10_kdav3"]
+[ext_resource type="Texture2D" uid="uid://gqbujwcbialb" path="res://Assets/SlimeOrange/SlimeOrange_00010.png" id="11_jpbtr"]
+[ext_resource type="Texture2D" uid="uid://8wwqxg14j22a" path="res://Assets/SlimeOrange/SlimeOrange_00011.png" id="12_qgdfx"]
+[ext_resource type="Texture2D" uid="uid://c785nxy5gl3cy" path="res://Assets/SlimeOrange/SlimeOrange_00013.png" id="13_qku5p"]
+[ext_resource type="Texture2D" uid="uid://cmtrbyp3mptov" path="res://Assets/SlimeOrange/SlimeOrange_00012.png" id="14_l1fjw"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_b5wqg"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("1_doop2")
+}, {
+"duration": 1.0,
+"texture": ExtResource("2_5hcft")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_nnovl")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_jmwgi")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_g2u8i")
+}, {
+"duration": 1.0,
+"texture": ExtResource("6_otto8")
+}, {
+"duration": 1.0,
+"texture": ExtResource("7_8q82m")
+}, {
+"duration": 1.0,
+"texture": ExtResource("8_epc7x")
+}, {
+"duration": 1.0,
+"texture": ExtResource("9_o7rgc")
+}, {
+"duration": 1.0,
+"texture": ExtResource("10_kdav3")
+}, {
+"duration": 1.0,
+"texture": ExtResource("11_jpbtr")
+}, {
+"duration": 1.0,
+"texture": ExtResource("12_qgdfx")
+}, {
+"duration": 1.0,
+"texture": ExtResource("13_qku5p")
+}, {
+"duration": 1.0,
+"texture": ExtResource("14_l1fjw")
+}],
+"loop": false,
+"name": &"default",
+"speed": 20.0
+}]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_5hcft"]
+radius = 94.89468
+
+[node name="enemy" type="CharacterBody2D"]
+script = ExtResource("1_5hcft")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="."]
+sprite_frames = SubResource("SpriteFrames_b5wqg")
+autoplay = "default"
+
+[node name="RayCast2D" type="RayCast2D" parent="."]
+
+[node name="Area2D" type="Area2D" parent="."]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D"]
+position = Vector2(2, 16)
+shape = SubResource("CircleShape2D_5hcft")

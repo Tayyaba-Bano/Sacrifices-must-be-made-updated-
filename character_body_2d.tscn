@@ -1,0 +1,123 @@
+[gd_scene load_steps=25 format=3 uid="uid://dqwk2f6atajj3"]
+
+[ext_resource type="Texture2D" uid="uid://byyw6qv6wnirx" path="res://Assets/2BlueWizardIdle/Chara - BlueIdle00000.png" id="1_2u5n8"]
+[ext_resource type="Script" uid="uid://bcgfq27stxf5k" path="res://character_body_2d.gd" id="1_73nau"]
+[ext_resource type="Texture2D" uid="uid://jldy6qrikm8u" path="res://Assets/2BlueWizardIdle/Chara - BlueIdle00001.png" id="2_73nau"]
+[ext_resource type="Texture2D" uid="uid://d2v4fugye4gx7" path="res://Assets/2BlueWizardIdle/Chara - BlueIdle00002.png" id="3_skrk8"]
+[ext_resource type="Texture2D" uid="uid://b7nhnhsu3427t" path="res://Assets/2BlueWizardIdle/Chara - BlueIdle00003.png" id="4_ye16i"]
+[ext_resource type="Texture2D" uid="uid://bmlobpldxeekm" path="res://Assets/2BlueWizardIdle/Chara - BlueIdle00004.png" id="5_75u2t"]
+[ext_resource type="Texture2D" uid="uid://dyofkdff5bvlx" path="res://Assets/2BlueWizardIdle/Chara - BlueIdle00005.png" id="6_7qa1u"]
+[ext_resource type="Texture2D" uid="uid://c3vcogbeip3q" path="res://Assets/2BlueWizardIdle/Chara - BlueIdle00006.png" id="7_8gu1l"]
+[ext_resource type="Texture2D" uid="uid://8el1owi2n4nh" path="res://Assets/2BlueWizardIdle/Chara - BlueIdle00007.png" id="8_jsgy1"]
+[ext_resource type="Texture2D" uid="uid://hslai8yyc2pm" path="res://Assets/2BlueWizardIdle/Chara - BlueIdle00008.png" id="9_el80s"]
+[ext_resource type="Texture2D" uid="uid://b1w3bo37kauvn" path="res://Assets/2BlueWizardIdle/Chara - BlueIdle00009.png" id="10_oxcm1"]
+[ext_resource type="Texture2D" uid="uid://dbglt5ugqhmu4" path="res://Assets/2BlueWizardIdle/Chara - BlueIdle00010.png" id="11_ltww1"]
+[ext_resource type="Texture2D" uid="uid://5spa7alr3hry" path="res://Assets/2BlueWizardIdle/Chara - BlueIdle00011.png" id="12_a7mna"]
+[ext_resource type="Texture2D" uid="uid://dhdu6fkcqdd0n" path="res://Assets/2BlueWizardIdle/Chara - BlueIdle00012.png" id="13_lmwkj"]
+[ext_resource type="Texture2D" uid="uid://eerovlwecvyd" path="res://Assets/2BlueWizardIdle/Chara - BlueIdle00013.png" id="14_k3r5w"]
+[ext_resource type="Texture2D" uid="uid://dnjayobme7xau" path="res://Assets/2BlueWizardWalk/Chara_BlueWalk00000.png" id="15_1rslu"]
+[ext_resource type="Texture2D" uid="uid://lmh62iq2mifh" path="res://Assets/2BlueWizardWalk/Chara_BlueWalk00001.png" id="16_3uyxa"]
+[ext_resource type="Texture2D" uid="uid://dappbr5b137l4" path="res://Assets/2BlueWizardWalk/Chara_BlueWalk00002.png" id="17_61y8d"]
+[ext_resource type="Texture2D" uid="uid://cr3x2ibadayux" path="res://Assets/2BlueWizardWalk/Chara_BlueWalk00003.png" id="18_8icv6"]
+[ext_resource type="Texture2D" uid="uid://c2b3pk7dc0t6d" path="res://Assets/2BlueWizardWalk/Chara_BlueWalk00004.png" id="19_mwn6v"]
+[ext_resource type="Texture2D" uid="uid://0c4gnikgddrc" path="res://Assets/2BlueWizardWalk/Chara_BlueWalk00005.png" id="20_ms8fj"]
+[ext_resource type="Texture2D" uid="uid://bxgw2tvg6dufl" path="res://Assets/2BlueWizardWalk/Chara_BlueWalk00006.png" id="21_unmcv"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_gh552"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("1_2u5n8")
+}, {
+"duration": 1.0,
+"texture": ExtResource("2_73nau")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_skrk8")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_ye16i")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_75u2t")
+}, {
+"duration": 1.0,
+"texture": ExtResource("6_7qa1u")
+}, {
+"duration": 1.0,
+"texture": ExtResource("7_8gu1l")
+}, {
+"duration": 1.0,
+"texture": ExtResource("8_jsgy1")
+}, {
+"duration": 1.0,
+"texture": ExtResource("9_el80s")
+}, {
+"duration": 1.0,
+"texture": ExtResource("10_oxcm1")
+}, {
+"duration": 1.0,
+"texture": ExtResource("11_ltww1")
+}, {
+"duration": 1.0,
+"texture": ExtResource("12_a7mna")
+}, {
+"duration": 1.0,
+"texture": ExtResource("13_lmwkj")
+}, {
+"duration": 1.0,
+"texture": ExtResource("14_k3r5w")
+}],
+"loop": true,
+"name": &"idle",
+"speed": 10.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("15_1rslu")
+}, {
+"duration": 1.0,
+"texture": ExtResource("16_3uyxa")
+}, {
+"duration": 1.0,
+"texture": ExtResource("17_61y8d")
+}, {
+"duration": 1.0,
+"texture": ExtResource("18_8icv6")
+}, {
+"duration": 1.0,
+"texture": ExtResource("19_mwn6v")
+}, {
+"duration": 1.0,
+"texture": ExtResource("20_ms8fj")
+}, {
+"duration": 1.0,
+"texture": ExtResource("21_unmcv")
+}],
+"loop": false,
+"name": &"walk",
+"speed": 10.0
+}]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_mbxdm"]
+radius = 56.0803
+
+[node name="player" type="CharacterBody2D"]
+z_index = 5
+collision_layer = 2
+script = ExtResource("1_73nau")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="."]
+sprite_frames = SubResource("SpriteFrames_gh552")
+animation = &"walk"
+autoplay = "idle"
+frame = 6
+frame_progress = 1.0
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+position = Vector2(-5, 48)
+shape = SubResource("CircleShape2D_mbxdm")
+
+[node name="Camera2D" type="Camera2D" parent="."]
+zoom = Vector2(0.575, 0.575)
+limit_bottom = 3100

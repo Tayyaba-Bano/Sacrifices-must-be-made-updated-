@@ -1,0 +1,83 @@
+[gd_scene load_steps=18 format=3 uid="uid://cl5pelwekada5"]
+
+[ext_resource type="Texture2D" uid="uid://7bwjy70s5b0s" path="res://Assets/SlimeGreen/SlimeBasic_00000.png" id="1_6ggc5"]
+[ext_resource type="Texture2D" uid="uid://cyqvlqlrlexlb" path="res://Assets/SlimeGreen/SlimeBasic_00001.png" id="2_b48k4"]
+[ext_resource type="Texture2D" uid="uid://cym1go1mdxrw8" path="res://Assets/SlimeGreen/SlimeBasic_00002.png" id="3_31ce7"]
+[ext_resource type="Texture2D" uid="uid://b2xkeirhrxfw3" path="res://Assets/SlimeGreen/SlimeBasic_00003.png" id="4_nowxr"]
+[ext_resource type="Texture2D" uid="uid://2mg1iv0jiwyd" path="res://Assets/SlimeGreen/SlimeBasic_00004.png" id="5_yfmhs"]
+[ext_resource type="Texture2D" uid="uid://dchygrxmxx1xq" path="res://Assets/SlimeGreen/SlimeBasic_00005.png" id="6_hagqt"]
+[ext_resource type="Texture2D" uid="uid://cvoh4bkkpykp" path="res://Assets/SlimeGreen/SlimeBasic_00006.png" id="7_pwq85"]
+[ext_resource type="Texture2D" uid="uid://dvkbysdp8jd0p" path="res://Assets/SlimeGreen/SlimeBasic_00007.png" id="8_uekmf"]
+[ext_resource type="Texture2D" uid="uid://cmhiw8bv45cab" path="res://Assets/SlimeGreen/SlimeBasic_00008.png" id="9_o2fkb"]
+[ext_resource type="Texture2D" uid="uid://bbioa6hyxks7g" path="res://Assets/SlimeGreen/SlimeBasic_00009.png" id="10_itray"]
+[ext_resource type="Texture2D" uid="uid://dvsuxth0trhuc" path="res://Assets/SlimeGreen/SlimeBasic_00010.png" id="11_0cb1b"]
+[ext_resource type="Texture2D" uid="uid://bganwyjl1032d" path="res://Assets/SlimeGreen/SlimeBasic_00011.png" id="12_d8dsn"]
+[ext_resource type="Texture2D" uid="uid://b15dhvab37f1c" path="res://Assets/SlimeGreen/SlimeBasic_00012.png" id="13_c82uy"]
+[ext_resource type="Texture2D" uid="uid://du4nsnjhkl8ea" path="res://Assets/SlimeGreen/SlimeBasic_00013.png" id="14_agt0o"]
+[ext_resource type="PackedScene" uid="uid://cq1dowdj6rjuy" path="res://killzone.tscn" id="15_s7hf1"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_ncgp5"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("1_6ggc5")
+}, {
+"duration": 1.0,
+"texture": ExtResource("2_b48k4")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_31ce7")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_nowxr")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_yfmhs")
+}, {
+"duration": 1.0,
+"texture": ExtResource("6_hagqt")
+}, {
+"duration": 1.0,
+"texture": ExtResource("7_pwq85")
+}, {
+"duration": 1.0,
+"texture": ExtResource("8_uekmf")
+}, {
+"duration": 1.0,
+"texture": ExtResource("9_o2fkb")
+}, {
+"duration": 1.0,
+"texture": ExtResource("10_itray")
+}, {
+"duration": 1.0,
+"texture": ExtResource("11_0cb1b")
+}, {
+"duration": 1.0,
+"texture": ExtResource("12_d8dsn")
+}, {
+"duration": 1.0,
+"texture": ExtResource("13_c82uy")
+}, {
+"duration": 1.0,
+"texture": ExtResource("14_agt0o")
+}],
+"loop": true,
+"name": &"default",
+"speed": 10.0
+}]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_7jtxw"]
+size = Vector2(234.5, 126.25)
+
+[node name="slime" type="Node2D"]
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="."]
+sprite_frames = SubResource("SpriteFrames_ncgp5")
+autoplay = "default"
+frame_progress = 0.94883597
+
+[node name="killzone" parent="." instance=ExtResource("15_s7hf1")]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="killzone"]
+position = Vector2(7, 3.125)
+shape = SubResource("RectangleShape2D_7jtxw")
